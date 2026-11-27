@@ -80,6 +80,9 @@ assets: engine maps
 	rsync -av engine/data/hellwave/textures dist/assets/
 	rsync -av engine/data/hellwave/materials dist/assets/
 	rsync -av \
+		--exclude='src/' \
+		engine/data/hellwave/progs dist/assets/
+	rsync -av \
 		--include='*.bsp' \
 		--include='*.nav' \
 		--include='*.lit' \
